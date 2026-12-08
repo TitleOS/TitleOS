@@ -8,7 +8,6 @@ Independent security researcher and AI/ML engineer. I find bugs, fine-tune open-
 - ⌨️ Decent at GoLang and Javascript (Especially WinJS)
 - 🎮 Former Xbox MVP. Years of Xbox One/Series & Xbox Live security research, including a wormable RCE reported to MSRC
 - 📚 Written about on Microsoft's OSGWiki for my Live Settings research
-- 📖 Self-published sci-fi author of the [Relativity](https://www.amazon.com/dp/B0GR1W27LD) series
 - 🏳️‍🌈 they/them · agender · pan
 
 ### Find me
